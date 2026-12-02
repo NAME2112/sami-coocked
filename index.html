@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<title>Sami Roasting Zone</title>
+<style>
+body {
+  background: #111;
+  color: white;
+  text-align: center;
+  font-family: Arial;
+  padding-top: 100px;
+}
+h1 { color: #ff3333; }
+button {
+  padding: 15px 30px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+#roast {
+  margin: 35px;
+  font-size: 24px;
+  color: #ffcc00;
+}
+</style>
+</head>
+<body>
+
+<h1>🔥 SAMI ROASTING ZONE 🔥</h1>
+<h2>Chapri React 😂</h2>
+
+<button onclick="roast()">ROAST SAMI</button>
+
+<div id="roast">বাটনে ক্লিক কর, Sami! 😈</div>
+
+<script>
+const roasts = [
+"Sami valo hoiya ja! 😭",
+"সওদা করা বন্ধ কর, সময় আছে এখনো! 😂",
+"Sami-এর attitude দেখে Google-ও confused! 💀",
+"ভাই, তোর confidence NASA-র rocket-এর থেকেও বেশি! 🚀",
+"Chapri React-এর CEO Sami! 🤣",
+"Sami update নিতে ভুলে গেছে! 😂",
+"ভাই, একটু normal হ! পৃথিবী এখনো প্রস্তুত না! 💀"
+];
+
+function roast() {
+  const random = Math.floor(Math.random() * roasts.length);
+  document.getElementById("roast").innerText = roasts[random];
+}
+</script>
+
+</body>
+</html>
